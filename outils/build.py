@@ -273,7 +273,7 @@ PERSONNE = {
     "worksFor": {
         "@type": "Organization",
         "name": "Studio Hamed Ouattara",
-        "foundingDate": "2002",
+        "foundingDate": "2000",
         "url": "https://studiohamedouattara.com",
         "address": {
             "@type": "PostalAddress",
